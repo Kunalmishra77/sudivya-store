@@ -1,0 +1,534 @@
+/* ===========================
+   🎨 Global Theme Colors
+   =========================== */
+:root {
+  --color-maroon: #800000;
+  --color-maroon-dark: #a00000;
+  --color-gold: #ffd700;
+  --color-gold-light: #ffdd57;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-gray: #333;
+  --color-blue: #1e90ff;
+  --color-green: #28a745;
+  --color-purple: #800080;
+  --color-contact-bg1: #fff3e0;
+  --color-contact-bg2: #fff8e1;
+  --color-form-bg: #fff8e1;
+  --color-form-text: #5c3a00;
+}
+
+/* ===========================
+   📌 Layout (Sticky Footer)
+   =========================== */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+main.flex-grow-1 {
+  flex: 1;
+}
+
+/* ===========================
+   📌 Navbar
+   =========================== */
+.navbar {
+  background-color: transparent !important;
+}
+.bg-maroon {
+  background-color: var(--color-maroon) !important;
+}
+.transition-bg {
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+.bg-maroon.shadow-sm {
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+.nav-link,
+.checkout {
+  color: var(--color-white);
+  transition: color 0.3s;
+}
+.nav-link:hover,
+.checkout:hover {
+  color: var(--color-gold);
+}
+
+/* Cart Icon Badge */
+.nav-cart {
+  position: absolute;
+  top: 0;
+  right: -8px;
+  background-color: transparent;
+  color: var(--color-white);
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 2px 6px;
+  border-radius: 50%;
+  transition: transform 0.3s, background-color 0.3s;
+}
+.animate-badge {
+  transform: scale(1.5);
+  background-color: var(--color-gold-light);
+}
+
+/* ===========================
+   📌 Footer
+   =========================== */
+.footer-sec {
+  background-color: var(--color-maroon);
+  color: var(--color-white);
+  transition: all 0.3s;
+}
+.footer-link {
+  color: var(--color-gold);
+  text-decoration: none;
+  transition: color 0.3s;
+}
+.footer-link:hover {
+  color: var(--color-white);
+  text-decoration: underline;
+}
+.footer-icon i {
+  font-size: 1.25rem;
+  color: var(--color-gold);
+  transition: transform 0.3s, color 0.3s;
+}
+.footer-icon:hover i {
+  color: var(--color-white);
+  transform: scale(1.2);
+}
+footer hr {
+  border-top: 1px solid #555;
+}
+
+/* ===========================
+   📌 Buttons & Text Utilities
+   =========================== */
+.btn-gold {
+  background: var(--color-maroon);
+  color: var(--color-white);
+}
+.btn-gold:hover {
+  background: var(--color-maroon-dark);
+}
+.btn-maroon {
+  background-color: var(--color-maroon);
+  color: var(--color-white);
+  border-radius: 8px;
+  transition: 0.3s;
+}
+.btn-maroon:hover {
+  background-color: var(--color-maroon-dark);
+  color: var(--color-white);
+}
+.text-maroon {
+  color: var(--color-maroon);
+}
+.text-gold {
+  color: var(--color-gold);
+}
+.text-blue {
+  color: var(--color-blue);
+}
+.text-green {
+  color: var(--color-green);
+}
+.text-purple {
+  color: var(--color-purple);
+}
+
+/* ===========================
+   📌 Testimonial Section
+   =========================== */
+.testimonial-section h2 {
+  font-weight: 700;
+  color: var(--color-gray);
+}
+.testimonial-swiper {
+  padding-bottom: 50px;
+}
+.testimonial-swiper .swiper-slide {
+  transition: transform 0.4s ease, filter 0.4s ease, opacity 0.4s ease;
+  opacity: 0.5;
+  filter: blur(2px);
+  transform: scale(0.9);
+}
+.testimonial-swiper .swiper-slide-active {
+  opacity: 1;
+  filter: blur(0);
+  transform: scale(1.05);
+}
+.testimonial-card {
+  border-radius: 15px;
+  transition: all 0.3s ease;
+}
+.testimonial-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ===========================
+   📌 About Section
+   =========================== */
+.about-section {
+  background: #f9f9f9;
+}
+.about-image-wrapper {
+  position: relative;
+}
+.about-image-wrapper img {
+  border-radius: 20px;
+  transition: transform 0.5s ease;
+}
+.about-image-wrapper img:hover {
+  transform: scale(1.03);
+}
+.about-badge {
+  position: absolute;
+  bottom: 20px;
+  left: 20px;
+  background: var(--color-white);
+  border-radius: 15px;
+  padding: 15px 20px;
+  text-align: center;
+}
+.about-badge h3 {
+  color: var(--color-blue);
+  font-size: 2rem;
+}
+.about-section h2 {
+  font-size: 2.2rem;
+  color: #222;
+}
+.about-section p {
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+/* Hero animation */
+.about-hero h1,
+.about-hero p {
+  animation: fadeInUp 1s ease-in-out;
+}
+@keyframes fadeInUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* ===========================
+   📌 Category Cards
+   =========================== */
+.category-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 0.5rem;
+}
+.category-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+  color: var(--color-gold);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.5rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+.category-card:hover .category-overlay {
+  opacity: 1;
+}
+
+/* ===========================
+   📌 Floating Diyas (Decoration)
+   =========================== */
+.diyas .diya {
+  position: absolute;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  background: radial-gradient(circle, var(--color-gold) 0%, #ff8c00 70%);
+  opacity: 0.25;
+  animation: float-diya 6s ease-in-out infinite alternate;
+}
+.diya-1 {
+  top: -20px;
+  left: 10%;
+}
+.diya-2 {
+  bottom: -20px;
+  right: 15%;
+}
+.diya-3 {
+  top: 40%;
+  right: -20px;
+}
+@keyframes float-diya {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(15px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* ===========================
+   📌 Contact Section (Puja Theme)
+   =========================== */
+.contact-section-puja {
+  position: relative;
+  background: linear-gradient(
+    135deg,
+    var(--color-contact-bg1),
+    var(--color-contact-bg2)
+  );
+  border-radius: 20px;
+  overflow: hidden;
+  color: var(--color-form-text);
+}
+.contact-section-puja h2 {
+  color: #b8860b;
+  font-weight: bold;
+}
+.contact-form-puja {
+  background-color: rgba(255, 248, 225, 0.85);
+  padding: 2rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+.contact-form-puja .form-control {
+  background-color: var(--color-form-bg);
+  border-radius: 10px;
+  color: var(--color-form-text);
+}
+.contact-form-puja .form-control:focus {
+  border-color: #ffbf00;
+  box-shadow: 0 0 8px rgba(255, 191, 0, 0.5);
+}
+.contact-form-puja label {
+  color: #8b5e3c;
+}
+.contact-form-puja .btn-gold {
+  background-color: var(--color-gold);
+  color: var(--color-form-text);
+  border: none;
+  transition: transform 0.3s;
+}
+.contact-form-puja .btn-gold:hover {
+  transform: translateY(-2px);
+}
+
+/* ===========================
+   📌 Policy / Info Pages
+   =========================== */
+.policy-page h1 {
+  font-weight: bold;
+}
+.policy-cards .card {
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.policy-cards .card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+.list-group-item {
+  border: none;
+  background-color: #f8f9fa;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  padding: 20px;
+}
+
+/* ===========================
+   📌 Cart Notification Drawer
+   =========================== */
+.cart-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.5s ease, visibility 0.5s ease; /* smoother fade */
+  z-index: 1999;
+}
+
+.cart-overlay.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 380px;
+  height: 100%;
+  background: #212529;
+  color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  transform: translateX(100%); /* Start hidden (offscreen) */
+  transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1); /* smooth & slow */
+  box-shadow: -4px 0px 12px rgba(0, 0, 0, 0.6);
+  border-left: 1px solid #444;
+}
+
+.cart-overlay.show .cart-drawer {
+  transform: translateX(0); /* Slide in */
+}
+
+/* Drawer Header */
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  border-bottom: 1px solid #444;
+  background: #111;
+}
+
+/* Drawer Body */
+.cart-body {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding: 1rem;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  background: #333;
+  padding: 0.6rem;
+  border-radius: 8px;
+}
+
+.cart-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Drawer Footer */
+.cart-footer {
+  padding: 1rem;
+  border-top: 1px solid #444;
+  background: #111;
+}
+
+/* ✅ Mobile bottom sheet style */
+@media (max-width: 768px) {
+  .cart-drawer {
+    width: 100%;
+    height: 80%;
+    bottom: 0;
+    top: auto;
+    right: 0;
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    border-left: none;
+    transform: translateY(100%);
+    box-shadow: 0px -4px 12px rgba(0, 0, 0, 0.6);
+  }
+  .cart-overlay.show .cart-drawer {
+    transform: translateY(0);
+  }
+  .cart-body {
+    max-height: 60%;
+  }
+}
+
+/* ===========================
+   📌 Product Card
+   =========================== */
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+}
+
+.product-card .product-img:hover {
+  transform: scale(1.08);
+}
+
+.product-card .product-image-wrapper {
+  overflow: hidden;
+  border-bottom: 1px solid #eee;
+}
+
+/* Small screens - navbar always maroon */
+@media (max-width: 991.98px) {
+  .navbar {
+    background-color: #800000 !important; /* Maroon */
+  }
+}
+@media (max-width: 991.98px) {
+  .hero-slider {
+    margin-top: 70px; /* navbar ki height */
+  }
+}
+.bg-maroon {
+  background-color: #800000 !important;
+}
+
+.marquee-container {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.marquee-track {
+  display: flex;
+  animation: scroll-alternate 40s linear infinite alternate; /* 🔄 alternate direction */
+  width: max-content;
+}
+
+.marquee-container:hover .marquee-track {
+  animation-play-state: paused; /* hover pe stop */
+}
+
+.marquee-card {
+  flex: 0 0 auto;
+  width: 250px;
+  margin-right: 20px;
+  cursor: pointer; /* ✅ hover pe pointer */
+  transition: transform 0.2s ease;
+}
+
+.marquee-card:hover {
+  transform: scale(1.05); /* thoda zoom effect */
+}
+
+@keyframes scroll-alternate {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
